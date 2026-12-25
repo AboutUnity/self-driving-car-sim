@@ -2,3 +2,13 @@
 *.tga filter=lfs diff=lfs merge=lfs -text
 *.png filter=lfs diff=lfs merge=lfs -text
 *.mp3 filter=lfs diff=lfs merge=lfs -text
+
+"/Assets/SampleScenes/Models/GroundObstacles.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/SampleScenes/Models/GroundRunway.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Standard Assets/Environment/Water/Water4/Models/OceanPlane.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/race-track-lake/Models/electrical-towers.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/race-track-lake/Models/race-track.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/race-track-lake/Models/road-signs.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/race-track-lake/Models/rocks-mountain-1.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/race-track-lake/Models/rocks-mountain-2.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/race-track-lake/Models/tire.FBX" filter=lfs diff=lfs merge=lfs -text
